@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MuntarPc - Carrito</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* Oculta todas las vistas del carrito por defecto */
+        .vista-carrito {
+            display: none;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #000;
+            max-width: 500px;
+            margin: 40px auto;
+        }
+        /* Muestra solo la vista que coincide con el enlace pulsado */
+        .vista-carrito:target {
+            display: block;
+        }
+        /* Si entras directo desde el menú (sin #), muestra el carrito vacío */
+        body:not(:has(.vista-carrito:target)) #vacio {
+            display: block;
+            text-align: center;
+        }
+        .btn-azul {
+            background-color: #007bff;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inici</a></li>
+                <li><a href="./Ordenadores montados.html">Ordenadores montados</a></li>
+                <li><a href="./Processadors.html">Procesador</a></li>
+                <li><a href="./RAM.html">RAM</a></li>
+                <li><a href="./Carrito.html">Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <article class="image-gallery">
+       
+        <div id="vacio" class="vista-carrito">
+           
+            <p>Aún no has añadido ningún producto.</p>
+            <br>
+            <a href="./Ordenadores montados.html" class="btn-azul">Ver ordenadores</a>
+        </div>
+         <div id="vacio" class="vista-carrito">
+           
+            <p>Aún no has añadido ningún producto.</p>
+            <br>
+            <a href="./Processadors.html" class="btn-azul">Ver procesadores</a>
+        </div>
+        <div id="vacio" class="vista-carrito">
+           
+            <p>Aún no has añadido ningún producto.</p>
+            <br>
+            <a href="./RAM.html" class="btn-azul">Ver RAMS</a>
+        </div>
+    
+
+        
+        <div id="pc1" class="vista-carrito">
+            <h2>Tu Carrito (1 producto)</h2>
+            <hr>
+            <p><strong>Producto:</strong> PcCom Ready AMD Ryzen 7 5700X / 32GB / 1TB SSD / RX 9060 XT 16GB / Windows 11 Home</p>
+            <h3>Total a pagar: 1499,00 €</h3>
+            <br>
+            <a href="#comprado" class="btn-azul">Finalizar compra</a>
+            <a href="./Ordenadores montados.html" style="margin-left: 15px; color: #333;">Seguir mirando</a>
+        </div>
+
+        
+        <div id="pc2" class="vista-carrito">
+            <h2>Tu Carrito (1 producto)</h2>
+            <hr>
+            <p><strong>Producto:</strong> PcCom Imperial AMD Ryzen 7 7800X3D / 32GB / 1TB SSD / RTX 5070 V2 / Windows 11 Home</p>
+            <h3>Total a pagar: 2499,00 €</h3>
+            <br>
+            <a href="#comprado" class="btn-azul">Finalizar compra</a>
+            <a href="./Ordenadores montados.html" style="margin-left: 15px; color: #333;">Seguir mirando</a>
+        </div>
+
+       
+        <div id="pc3" class="vista-carrito">
+            <h2>Tu Carrito (1 producto)</h2>
+            <hr>
+            <p><strong>Producto:</strong> PcCom Imperial Intel Core i7-14700KF / 32GB / 1TB SSD / RTX 5070 Ti / Windows 11 Home</p>
+            <h3>Total a pagar: 2899,00 €</h3>
+            <br>
+            <a href="#comprado" class="btn-azul">Finalizar compra</a>
+            <a href="./Ordenadores montados.html" style="margin-left: 15px; color: #333;">Seguir mirando</a>
+        </div>
+
+      
+        <div id="pc4" class="vista-carrito">
+            <h2>Tu Carrito (1 producto)</h2>
+            <hr>
+            <p><strong>Producto:</strong> PcCom Lite AMD Ryzen 5 8400F / 16GB / 1TB SSD / RX 9060 XT 16GB / Windows 11 Home Space</p>
+            <h3>Total a pagar: 1323,99 €</h3>
+            <br>
+            <a href="#comprado" class="btn-azul">Finalizar compra</a>
+            <a href="./Ordenadores montados.html" style="margin-left: 15px; color: #333;">Seguir mirando</a>
+        </div>
+
+        
+       
+   
+</body>
+</html>
